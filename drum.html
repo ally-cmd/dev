@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Drum Set - Harmony Music Store</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f4f4f4;
+}
+
+/* HEADER */
+.header{
+  background:rgb(7,23,68);
+  color:white;
+  padding:30px;
+  text-align:center;
+}
+
+/* MAIN LAYOUT */
+.container{
+  display:flex;
+  min-height:80vh;
+}
+
+/* SIDEBAR */
+.sidebar{
+  width:220px;
+  background:rgb(85,6,95);
+  padding:20px;
+  text-align:center;
+}
+
+.sidebar a{
+  display:block;
+  color:white;
+  text-decoration:none;
+  padding:12px;
+  margin:15px 0;
+  background:black;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.sidebar a:hover{
+  background:orange;
+  color:black;
+}
+
+/* CONTENT */
+.content{
+  flex:1;
+  padding:30px;
+  text-align:center;
+}
+
+/* PRICE */
+.price{
+  font-size:22px;
+  color:green;
+  margin-bottom:20px;
+}
+
+/* IMAGE GALLERY */
+.gallery{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+}
+
+.gallery img{
+  width:200px;
+  height:200px;
+  object-fit:contain;
+  background:white;
+  padding:10px;
+  border-radius:10px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* DESCRIPTION */
+.description{
+  margin-top:20px;
+  font-size:18px;
+}
+
+/* BUTTON */
+button{
+  padding:12px 30px;
+  background:orange;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:20px;
+  transition:0.3s;
+}
+
+button:hover{
+  background:darkorange;
+  color:white;
+}
+
+/* FOOTER */
+.footer{
+  background:rgb(130,248,83);
+  text-align:center;
+  padding:20px;
+  font-weight:bold;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .container{
+    flex-direction:column;
+  }
+  .sidebar{
+    width:100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>Drum Set</h1>
+</div>
+
+<div class="container">
+
+  <div class="sidebar">
+    <a href="products.html">Back to Products</a>
+    <a href="offers.html">Go to Offers</a>
+  </div>
+
+  <div class="content">
+    <div class="price">Price: Tsh 900,000</div>
+
+    <div class="gallery">
+      <img src="d1.jpg" alt="Drum 1">
+      <img src="d2.jpg" alt="Drum 2">
+      <img src="d3.jpg" alt="Drum 3">
+      <img src="d4.jpg" alt="Drum 4">
+      <img src="d5.jpg" alt="Drum 5">
+    </div>
+
+    <p class="description">
+      Complete drum set suitable for church performances, live bands, studio recording, and music practice.
+      Strong sound quality and durable material.
+    </p>
+<a href="contact.html">
+  <button>Buy Now</button>
+</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  Harmony Music Store
+</div>
+
+</body>
+</html>

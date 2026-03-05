@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Trumpet</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Header */
+#d1 {
+    width: 100%;
+    height: 150px;
+    background: rgb(7,23,68);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Main container */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 900px;
+}
+
+/* Sidebar */
+#d2 {
+    flex: 1 1 200px; /* flexible width, min 200px */
+    background: rgb(85,6,95);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+#d2 a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px auto;
+    background: black;
+    border-radius: 5px;
+    max-width: 150px;
+}
+
+#d2 a:hover {
+    background: orange;
+}
+
+/* Main content */
+#d3 {
+    flex: 3 1 600px; /* flexible width, min 600px */
+    background: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+}
+
+#d3 img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+#d3 button {
+    padding: 10px 20px;
+    background: orange;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#d3 button:hover {
+    background: black;
+    color: white;
+}
+
+/* Footer */
+#d5 {
+    width: 100%;
+    height: 100px;
+    background: rgb(130,248,83);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Responsive */
+@media(max-width: 800px){
+    .container {
+        flex-direction: column;
+    }
+    #d2, #d3 {
+        flex: 1 1 100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<div id="d1">
+    <h1>Trumpet</h1>
+</div>
+
+<div class="container">
+    <div id="d2">
+        <a href="products.html">Back to Products</a>
+        <a href="offers.html">Go to Offers</a>
+    </div>
+
+    <div id="d3">
+        <h2>Price: Tsh 500,000</h2>
+
+        <img src="t1.jpg" alt="Trumpet Image 1">
+        <img src="t2.jpg" alt="Trumpet Image 2">
+        <img src="t3.jpg" alt="Trumpet Image 3">
+        <img src="t4.jpg" alt="Trumpet Image 4">
+        <img src="t5.jpg" alt="Trumpet Image 5">
+
+        <p>Brass trumpet with bright sound ideal for bands and orchestras.</p>
+        <a href="contact.html">
+  <button>Buy Now</button>
+</a>
+    </div>
+</div>
+
+<div id="d5">
+    <p>Harmony Music Store</p>
+</div>
+
+</body>
+</html>

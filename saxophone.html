@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Saxophone</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* HEADER */
+#d1 {
+  width: 100%;
+  background: rgb(7,23,68);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px 0;
+}
+
+/* SIDEBAR */
+#d2 {
+  width: 220px;
+  min-height: calc(100vh - 250px);
+  background: rgb(85,6,95);
+  color: white;
+  padding: 20px 10px;
+  float: left;
+  box-sizing: border-box;
+}
+#d2 a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  margin: 10px 0;
+  background: black;
+  border-radius: 5px;
+  transition: 0.3s;
+  text-align: center;
+}
+#d2 a:hover {
+  background: orange;
+}
+
+/* MAIN CONTENT */
+#d3 {
+  margin-left: 240px; /* same as sidebar width + padding */
+  padding: 20px;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: calc(100vh - 250px);
+  box-sizing: border-box;
+}
+
+#d3 h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* IMAGE GRID */
+.image-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.image-grid img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+.image-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* BUTTON */
+button {
+  padding: 12px 25px;
+  background: orange;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: black;
+  color: white;
+}
+
+/* FOOTER */
+#d5 {
+  width: 100%;
+  height: 80px;
+  background: rgb(130,248,83);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  position: relative;
+  clear: both;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  #d2 {
+    width: 100%;
+    float: none;
+    display: flex;
+    justify-content: center;
+  }
+  #d2 a {
+    margin: 5px;
+  }
+  #d3 {
+    margin-left: 0;
+  }
+  .image-grid img {
+    width: 140px;
+    height: 140px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div id="d1">
+  <h1>Saxophone</h1>
+</div>
+
+<div id="d2">
+  <a href="products.html">Back to Products</a>
+  <a href="offers.html">Go to Offers</a>
+</div>
+
+<div id="d3">
+  <h2>Price: Tsh 850,000</h2>
+
+  <div class="image-grid">
+    <img src="s1.jpg" alt="Saxophone Image 1">
+    <img src="s2.jpg" alt="Saxophone Image 2">
+    <img src="s3.jpg" alt="Saxophone Image 3">
+    <img src="s4.jpg" alt="Saxophone Image 4">
+    <img src="s5.jpg" alt="Saxophone Image 5">
+  </div>
+
+  <p>Professional saxophone with smooth jazz and classical sound. Perfect for beginners and professional musicians alike.</p>
+  <a href="contact.html">
+  <button>Buy Now</button>
+</a>
+</div>
+
+<div id="d5">
+  <p>Harmony Music Store</p>
+</div>
+
+</body>
+</html>
